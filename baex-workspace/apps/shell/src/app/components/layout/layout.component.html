@@ -1,0 +1,17 @@
+<mat-sidenav-container class="h-screen bg-bg-body transition-colors duration-300">
+  <mat-sidenav #sidenav mode="side" [opened]="isSidebarOpen()" class="!w-64 border-r border-gray-200 dark:border-gray-700 bg-bg-card shadow-sm">
+    <app-navbar></app-navbar>
+  </mat-sidenav>
+
+  <mat-sidenav-content class="!flex !flex-col h-full overflow-hidden bg-bg-body">
+    <!-- Header Toolbar -->
+    <app-header-toolbar (toggleSidebar)="toggleSidebar()"></app-header-toolbar>
+
+    <!-- Main Content -->
+    <main class="flex-1 overflow-y-auto p-6 flex flex-col">
+      <div class="max-w-7xl mx-auto w-full bg-bg-card rounded-xl shadow-sm flex-1 p-6 transition-colors duration-300">
+        <router-outlet />
+      </div>
+    </main>
+  </mat-sidenav-content>
+</mat-sidenav-container>

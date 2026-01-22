@@ -1,0 +1,18 @@
+{
+  "/api/app": {
+    "target": "http://api.test.baexpress.io:7409",
+    "secure": false,
+    "changeOrigin": true,
+    "pathRewrite": {
+      "^/api/app": "/api"
+    }
+  },
+  "/api/web": {
+    "target": "http://api.test.baexpress.io:7429",
+    "secure": false,
+    "changeOrigin": true,
+    "pathRewrite": {
+      "^/api/web": "/api"
+    }
+  }
+}

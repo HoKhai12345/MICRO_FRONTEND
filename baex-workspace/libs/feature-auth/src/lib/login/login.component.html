@@ -1,0 +1,71 @@
+<div class="min-h-screen flex items-center justify-center bg-gradient-to-br from-cyan-500 to-blue-700 p-4 relative">
+
+  <!-- Language Switcher -->
+  <div class="absolute top-4 right-4">
+    <button mat-button [matMenuTriggerFor]="langMenu" class="!text-white">
+      <mat-icon class="mr-1">language</mat-icon>
+      <span class="uppercase">{{ languageService.currentLang() }}</span>
+      <mat-icon>arrow_drop_down</mat-icon>
+    </button>
+    <mat-menu #langMenu="matMenu">
+      <button mat-menu-item (click)="changeLanguage('vi')">
+        <span [class.font-bold]="languageService.currentLang() === 'vi'">Tiếng Việt</span>
+      </button>
+      <button mat-menu-item (click)="changeLanguage('en')">
+        <span [class.font-bold]="languageService.currentLang() === 'en'">English</span>
+      </button>
+    </mat-menu>
+  </div>
+
+  <mat-card class="w-full max-w-md !rounded-2xl !shadow-xl">
+    <mat-card-header class="justify-center mb-6 pt-4">
+      <div class="flex flex-col items-center">
+        <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mb-4 text-indigo-600">
+          <mat-icon class="!w-8 !h-8 !text-3xl">lock</mat-icon>
+        </div>
+        <mat-card-title class="text-2xl font-bold text-gray-800 mb-1">{{'AUTH.LOGIN.TITLE' | translate}}</mat-card-title>
+        <mat-card-subtitle class="text-gray-500">{{'AUTH.LOGIN.SUBTITLE' | translate}}</mat-card-subtitle>
+      </div>
+    </mat-card-header>
+
+    <mat-card-content>
+      <form (ngSubmit)="onLogin()" class="flex flex-col gap-4">
+        <mat-form-field appearance="outline" class="w-full">
+          <mat-label>{{'AUTH.LOGIN.USERNAME_LABEL' | translate}}</mat-label>
+          <input matInput [(ngModel)]="username" name="username" [placeholder]="'AUTH.LOGIN.USERNAME_PLACEHOLDER' | translate" required [disabled]="isLoading()">
+          <mat-icon matSuffix>person</mat-icon>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="w-full">
+          <mat-label>{{'AUTH.LOGIN.PASSWORD_LABEL' | translate}}</mat-label>
+          <input matInput [type]="hidePassword ? 'password' : 'text'" [(ngModel)]="password" name="password" [placeholder]="'AUTH.LOGIN.PASSWORD_PLACEHOLDER' | translate" required [disabled]="isLoading()">
+          <button mat-icon-button matSuffix (click)="hidePassword = !hidePassword" [attr.aria-label]="'Hide password'" [attr.aria-pressed]="hidePassword" type="button" [disabled]="isLoading()">
+            <mat-icon>{{hidePassword ? 'visibility_off' : 'visibility'}}</mat-icon>
+          </button>
+        </mat-form-field>
+
+        <div class="flex justify-between items-center mb-2">
+          <div class="flex items-center">
+            <!-- Checkbox "Nhớ mật khẩu" có thể thêm sau -->
+          </div>
+          <a href="#" class="text-sm text-indigo-600 hover:text-indigo-800 font-medium no-underline">{{'AUTH.LOGIN.FORGOT_PASSWORD' | translate}}</a>
+        </div>
+
+        <button mat-flat-button color="primary" type="submit" class="!h-12 !text-lg !rounded-lg w-full" [disabled]="isLoading()">
+          @if (!isLoading()) {
+            {{'AUTH.LOGIN.BUTTON_LOGIN' | translate}}
+          } @else {
+            <div class="flex items-center justify-center gap-2">
+              <mat-spinner diameter="24" class="custom-spinner"></mat-spinner>
+              <span>{{'AUTH.LOGIN.BUTTON_LOGGING_IN' | translate}}</span>
+            </div>
+          }
+        </button>
+      </form>
+    </mat-card-content>
+
+    <mat-card-footer class="pb-6 pt-2">
+      <!-- Removed registration link as requested -->
+    </mat-card-footer>
+  </mat-card>
+</div>

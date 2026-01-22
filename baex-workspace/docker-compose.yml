@@ -1,0 +1,40 @@
+services:
+  # 1. Ứng dụng chính (Shell)
+  bae-mfe-shell:
+    build:
+      context: .
+      args:
+        APP_NAME: shell
+    ports:
+      - "4200:80"
+    volumes:
+      # Ghi đè file manifest để trỏ đúng URL của các container khác
+      - ./apps/shell/src/assets/module-federation.manifest.json:/usr/share/nginx/html/assets/module-federation.manifest.json
+    networks:
+      - bae-mfe-net
+
+  # 2. Module Authentication (Remote)
+  bae-mfe-auth:
+    build:
+      context: .
+      args:
+        APP_NAME: auth
+    ports:
+      - "4201:80"
+    networks:
+      - bae-mfe-net
+
+  # 3. Module Sample (Remote)
+  bae-mfe-sample:
+    build:
+      context: .
+      args:
+        APP_NAME: sample
+    ports:
+      - "4202:80"
+    networks:
+      - bae-mfe-net
+
+networks:
+  bae-mfe-net:
+    driver: bridge

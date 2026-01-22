@@ -1,0 +1,1 @@
+cd baex-workspace && npm run lint-staged

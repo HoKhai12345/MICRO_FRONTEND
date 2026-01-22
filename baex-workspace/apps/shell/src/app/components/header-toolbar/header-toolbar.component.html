@@ -1,0 +1,61 @@
+<mat-toolbar class="bg-bg-card border-b border-gray-200 dark:border-gray-700 !h-16 px-4 flex justify-between items-center z-50 relative shadow-sm shrink-0 transition-colors duration-300">
+  <div class="flex items-center">
+    <button mat-icon-button (click)="onToggleSidebar()" class="mr-2 text-text-muted">
+      <mat-icon>menu</mat-icon>
+    </button>
+  </div>
+
+  <div class="flex items-center gap-2">
+    <!-- Language Switcher -->
+    <div class="flex items-center gap-3 mr-4">
+      <button
+        class="w-8 h-8 rounded-full flex items-center justify-center border transition-all duration-200 focus:outline-none hover:opacity-100 hover:scale-110 p-[2px]"
+        [class.border-primary]="currentLang() === 'vi'"
+        [class.border-transparent]="currentLang() !== 'vi'"
+        [class.opacity-100]="currentLang() === 'vi'"
+        [class.opacity-60]="currentLang() !== 'vi'"
+        (click)="changeLang('vi')"
+        matTooltip="Tiếng Việt">
+        <img src="https://flagcdn.com/w40/vn.png" alt="Vietnam Flag" class="w-full h-full rounded-full object-cover shadow-sm" />
+      </button>
+      <button
+        class="w-8 h-8 rounded-full flex items-center justify-center border transition-all duration-200 focus:outline-none hover:opacity-100 hover:scale-110 p-[2px]"
+        [class.border-primary]="currentLang() === 'en'"
+        [class.border-transparent]="currentLang() !== 'en'"
+        [class.opacity-100]="currentLang() === 'en'"
+        [class.opacity-60]="currentLang() !== 'en'"
+        (click)="changeLang('en')"
+        matTooltip="English">
+        <img src="https://flagcdn.com/w40/gb.png" alt="UK Flag" class="w-full h-full rounded-full object-cover shadow-sm" />
+      </button>
+    </div>
+
+    <!-- User Profile -->
+    <button
+      [matMenuTriggerFor]="userMenu"
+      class="ml-2 w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center font-semibold text-sm shadow-md hover:opacity-90 transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary cursor-pointer border-none">
+      {{ (currentUser()?.code?.charAt(0) || 'A') | uppercase }}
+    </button>
+    <mat-menu #userMenu="matMenu">
+      <button mat-menu-item>
+        <mat-icon>person</mat-icon>
+        <span>{{ currentUser()?.fullName || 'Hồ sơ cá nhân' }}</span>
+      </button>
+      <button mat-menu-item>
+        <mat-icon>settings</mat-icon>
+        <span>Cài đặt</span>
+      </button>
+
+      <!-- Theme Switcher -->
+      <button mat-menu-item (click)="toggleTheme()">
+        <mat-icon>{{ isDarkMode() ? 'light_mode' : 'dark_mode' }}</mat-icon>
+        <span>{{ isDarkMode() ? 'Chế độ sáng' : 'Chế độ tối' }}</span>
+      </button>
+      <mat-divider></mat-divider>
+      <button mat-menu-item (click)="logout()">
+        <mat-icon color="warn">logout</mat-icon>
+        <span class="text-red-600">Đăng xuất</span>
+      </button>
+    </mat-menu>
+  </div>
+</mat-toolbar>

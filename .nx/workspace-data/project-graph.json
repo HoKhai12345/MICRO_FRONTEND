@@ -1,0 +1,716 @@
+{
+  "nodes": {
+    "data-access": {
+      "name": "data-access",
+      "type": "lib",
+      "data": {
+        "root": "baex-workspace/libs/shared/data-access",
+        "name": "data-access",
+        "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+        "sourceRoot": "libs/shared/data-access/src",
+        "prefix": "lib",
+        "projectType": "library",
+        "tags": [],
+        "targets": {
+          "test": {
+            "executor": "@nx/vite:test",
+            "outputs": [
+              "{options.reportsDirectory}"
+            ],
+            "options": {
+              "reportsDirectory": "../../../coverage/libs/shared/data-access"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint": {
+            "executor": "@nx/eslint:lint",
+            "configurations": {},
+            "options": {},
+            "parallelism": true
+          }
+        },
+        "implicitDependencies": []
+      }
+    },
+    "ui-kit": {
+      "name": "ui-kit",
+      "type": "lib",
+      "data": {
+        "root": "baex-workspace/libs/shared/ui-kit",
+        "name": "ui-kit",
+        "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+        "sourceRoot": "libs/shared/ui-kit/src",
+        "prefix": "lib",
+        "projectType": "library",
+        "tags": [],
+        "targets": {
+          "test": {
+            "executor": "@nx/vite:test",
+            "outputs": [
+              "{options.reportsDirectory}"
+            ],
+            "options": {
+              "reportsDirectory": "../../../coverage/libs/shared/ui-kit"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint": {
+            "executor": "@nx/eslint:lint",
+            "configurations": {},
+            "options": {},
+            "parallelism": true
+          }
+        },
+        "implicitDependencies": []
+      }
+    },
+    "feature-auth": {
+      "name": "feature-auth",
+      "type": "lib",
+      "data": {
+        "root": "baex-workspace/libs/feature-auth",
+        "name": "feature-auth",
+        "$schema": "../../node_modules/nx/schemas/project-schema.json",
+        "sourceRoot": "libs/feature-auth/src",
+        "prefix": "lib",
+        "projectType": "library",
+        "tags": [],
+        "targets": {
+          "test": {
+            "executor": "@nx/vite:test",
+            "outputs": [
+              "{options.reportsDirectory}"
+            ],
+            "options": {
+              "reportsDirectory": "../../coverage/libs/feature-auth"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint": {
+            "executor": "@nx/eslint:lint",
+            "configurations": {},
+            "options": {},
+            "parallelism": true
+          }
+        },
+        "implicitDependencies": []
+      }
+    },
+    "i18n": {
+      "name": "i18n",
+      "type": "lib",
+      "data": {
+        "root": "baex-workspace/libs/shared/i18n",
+        "name": "i18n",
+        "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+        "sourceRoot": "libs/shared/i18n/src",
+        "prefix": "lib",
+        "projectType": "library",
+        "tags": [],
+        "targets": {
+          "test": {
+            "executor": "@nx/vite:test",
+            "outputs": [
+              "{options.reportsDirectory}"
+            ],
+            "options": {
+              "reportsDirectory": "../../../coverage/libs/shared/i18n"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint": {
+            "executor": "@nx/eslint:lint",
+            "configurations": {},
+            "options": {},
+            "parallelism": true
+          }
+        },
+        "implicitDependencies": []
+      }
+    },
+    "env": {
+      "name": "env",
+      "type": "lib",
+      "data": {
+        "root": "baex-workspace/libs/shared/env",
+        "name": "env",
+        "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+        "sourceRoot": "libs/shared/env/src",
+        "prefix": "lib",
+        "projectType": "library",
+        "tags": [],
+        "targets": {
+          "test": {
+            "executor": "@nx/vite:test",
+            "outputs": [
+              "{options.reportsDirectory}"
+            ],
+            "options": {
+              "reportsDirectory": "../../../coverage/libs/shared/env"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint": {
+            "executor": "@nx/eslint:lint",
+            "configurations": {},
+            "options": {},
+            "parallelism": true
+          }
+        },
+        "implicitDependencies": []
+      }
+    },
+    "sample-e2e": {
+      "name": "sample-e2e",
+      "type": "e2e",
+      "data": {
+        "root": "baex-workspace/apps/sample-e2e",
+        "name": "sample-e2e",
+        "$schema": "../../node_modules/nx/schemas/project-schema.json",
+        "projectType": "application",
+        "sourceRoot": "apps/sample-e2e/src",
+        "implicitDependencies": [
+          "sample"
+        ],
+        "targets": {},
+        "tags": []
+      }
+    },
+    "sample-mfe": {
+      "name": "sample-mfe",
+      "type": "lib",
+      "data": {
+        "root": "baex-workspace/libs/sample-mfe",
+        "name": "sample-mfe",
+        "$schema": "../../node_modules/nx/schemas/project-schema.json",
+        "sourceRoot": "libs/sample-mfe/src",
+        "prefix": "lib",
+        "projectType": "library",
+        "tags": [],
+        "targets": {
+          "test": {
+            "executor": "@nx/vite:test",
+            "outputs": [
+              "{options.reportsDirectory}"
+            ],
+            "options": {
+              "reportsDirectory": "../../coverage/libs/sample-mfe"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint": {
+            "executor": "@nx/eslint:lint",
+            "configurations": {},
+            "options": {},
+            "parallelism": true
+          }
+        },
+        "implicitDependencies": []
+      }
+    },
+    "shell-e2e": {
+      "name": "shell-e2e",
+      "type": "e2e",
+      "data": {
+        "root": "baex-workspace/apps/shell-e2e",
+        "name": "shell-e2e",
+        "$schema": "../../node_modules/nx/schemas/project-schema.json",
+        "projectType": "application",
+        "sourceRoot": "apps/shell-e2e/src",
+        "implicitDependencies": [
+          "shell"
+        ],
+        "targets": {},
+        "tags": []
+      }
+    },
+    "auth-e2e": {
+      "name": "auth-e2e",
+      "type": "e2e",
+      "data": {
+        "root": "baex-workspace/apps/auth-e2e",
+        "name": "auth-e2e",
+        "$schema": "../../node_modules/nx/schemas/project-schema.json",
+        "projectType": "application",
+        "sourceRoot": "apps/auth-e2e/src",
+        "implicitDependencies": [
+          "auth"
+        ],
+        "targets": {},
+        "tags": []
+      }
+    },
+    "sample": {
+      "name": "sample",
+      "type": "app",
+      "data": {
+        "root": "baex-workspace/apps/sample",
+        "name": "sample",
+        "$schema": "../../node_modules/nx/schemas/project-schema.json",
+        "projectType": "application",
+        "prefix": "app",
+        "sourceRoot": "apps/sample/src",
+        "tags": [],
+        "targets": {
+          "build": {
+            "executor": "@nx/angular:webpack-browser",
+            "outputs": [
+              "{options.outputPath}"
+            ],
+            "options": {
+              "outputPath": "dist/apps/sample",
+              "index": "apps/sample/src/index.html",
+              "main": "apps/sample/src/main.ts",
+              "polyfills": [
+                "zone.js"
+              ],
+              "tsConfig": "apps/sample/tsconfig.app.json",
+              "inlineStyleLanguage": "scss",
+              "assets": [
+                {
+                  "glob": "**/*",
+                  "input": "apps/sample/public"
+                }
+              ],
+              "styles": [
+                "apps/sample/src/styles.scss"
+              ],
+              "customWebpackConfig": {
+                "path": "apps/sample/webpack.config.ts"
+              }
+            },
+            "configurations": {
+              "production": {
+                "budgets": [
+                  {
+                    "type": "initial",
+                    "maximumWarning": "500kb",
+                    "maximumError": "1mb"
+                  },
+                  {
+                    "type": "anyComponentStyle",
+                    "maximumWarning": "4kb",
+                    "maximumError": "8kb"
+                  }
+                ],
+                "outputHashing": "all",
+                "customWebpackConfig": {
+                  "path": "apps/sample/webpack.prod.config.ts"
+                }
+              },
+              "development": {
+                "buildOptimizer": false,
+                "optimization": false,
+                "vendorChunk": true,
+                "extractLicenses": false,
+                "sourceMap": true,
+                "namedChunks": true
+              }
+            },
+            "defaultConfiguration": "production",
+            "parallelism": true
+          },
+          "serve": {
+            "continuous": true,
+            "executor": "@nx/angular:dev-server",
+            "options": {
+              "port": 4202,
+              "publicHost": "http://localhost:4202"
+            },
+            "configurations": {
+              "production": {
+                "buildTarget": "sample:build:production"
+              },
+              "development": {
+                "buildTarget": "sample:build:development"
+              }
+            },
+            "defaultConfiguration": "development",
+            "dependsOn": [
+              "shell:serve"
+            ],
+            "parallelism": true
+          },
+          "extract-i18n": {
+            "executor": "@angular-devkit/build-angular:extract-i18n",
+            "options": {
+              "buildTarget": "sample:build"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint": {
+            "executor": "@nx/eslint:lint",
+            "configurations": {},
+            "options": {},
+            "parallelism": true
+          },
+          "test": {
+            "executor": "@nx/vite:test",
+            "outputs": [
+              "{options.reportsDirectory}"
+            ],
+            "options": {
+              "reportsDirectory": "../../coverage/apps/sample"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "serve-static": {
+            "continuous": true,
+            "executor": "@nx/web:file-server",
+            "defaultConfiguration": "production",
+            "options": {
+              "buildTarget": "sample:build",
+              "port": 4202,
+              "watch": false
+            },
+            "configurations": {
+              "development": {
+                "buildTarget": "sample:build:development"
+              },
+              "production": {
+                "buildTarget": "sample:build:production"
+              }
+            },
+            "parallelism": true
+          }
+        },
+        "implicitDependencies": []
+      }
+    },
+    "shell": {
+      "name": "shell",
+      "type": "app",
+      "data": {
+        "root": "baex-workspace/apps/shell",
+        "name": "shell",
+        "$schema": "../../node_modules/nx/schemas/project-schema.json",
+        "projectType": "application",
+        "prefix": "app",
+        "sourceRoot": "apps/shell/src",
+        "tags": [],
+        "targets": {
+          "build": {
+            "executor": "@nx/angular:webpack-browser",
+            "outputs": [
+              "{options.outputPath}"
+            ],
+            "options": {
+              "stylePreprocessorOptions": {
+                "includePaths": [
+                  "libs/shared/ui-kit/src/lib/styles"
+                ]
+              },
+              "outputPath": "dist/apps/shell",
+              "index": "apps/shell/src/index.html",
+              "main": "apps/shell/src/main.ts",
+              "polyfills": [
+                "zone.js"
+              ],
+              "tsConfig": "apps/shell/tsconfig.app.json",
+              "inlineStyleLanguage": "scss",
+              "assets": [
+                {
+                  "glob": "**/*",
+                  "input": "apps/shell/src/assets",
+                  "output": "assets"
+                },
+                {
+                  "glob": "**/*",
+                  "input": "apps/shell/public"
+                }
+              ],
+              "styles": [
+                "apps/shell/src/styles.scss"
+              ],
+              "customWebpackConfig": {
+                "path": "apps/shell/webpack.config.ts"
+              }
+            },
+            "configurations": {
+              "production": {
+                "budgets": [
+                  {
+                    "type": "initial",
+                    "maximumWarning": "500kb",
+                    "maximumError": "1mb"
+                  },
+                  {
+                    "type": "anyComponentStyle",
+                    "maximumWarning": "4kb",
+                    "maximumError": "8kb"
+                  }
+                ],
+                "outputHashing": "all",
+                "customWebpackConfig": {
+                  "path": "apps/shell/webpack.prod.config.ts"
+                }
+              },
+              "development": {
+                "buildOptimizer": false,
+                "optimization": false,
+                "vendorChunk": true,
+                "extractLicenses": false,
+                "sourceMap": true,
+                "namedChunks": true
+              }
+            },
+            "defaultConfiguration": "production",
+            "parallelism": true
+          },
+          "serve": {
+            "continuous": true,
+            "executor": "@nx/angular:module-federation-dev-server",
+            "options": {
+              "port": 4200,
+              "publicHost": "http://localhost:4200",
+              "proxyConfig": "apps/shell/proxy.conf.json",
+              "headers": {
+                "Access-Control-Allow-Origin": "*"
+              }
+            },
+            "configurations": {
+              "production": {
+                "buildTarget": "shell:build:production"
+              },
+              "development": {
+                "buildTarget": "shell:build:development"
+              }
+            },
+            "defaultConfiguration": "development",
+            "parallelism": true
+          },
+          "extract-i18n": {
+            "executor": "@angular-devkit/build-angular:extract-i18n",
+            "options": {
+              "buildTarget": "shell:build"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint": {
+            "executor": "@nx/eslint:lint",
+            "configurations": {},
+            "options": {},
+            "parallelism": true
+          },
+          "test": {
+            "executor": "@nx/vite:test",
+            "outputs": [
+              "{options.reportsDirectory}"
+            ],
+            "options": {
+              "reportsDirectory": "../../coverage/apps/shell"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "serve-static": {
+            "continuous": true,
+            "executor": "@nx/web:file-server",
+            "options": {
+              "buildTarget": "shell:build",
+              "port": 4200,
+              "spa": true
+            },
+            "configurations": {},
+            "parallelism": true
+          }
+        },
+        "implicitDependencies": []
+      }
+    },
+    "auth": {
+      "name": "auth",
+      "type": "app",
+      "data": {
+        "root": "baex-workspace/apps/auth",
+        "name": "auth",
+        "$schema": "../../node_modules/nx/schemas/project-schema.json",
+        "projectType": "application",
+        "prefix": "app",
+        "sourceRoot": "apps/auth/src",
+        "tags": [],
+        "targets": {
+          "build": {
+            "executor": "@nx/angular:webpack-browser",
+            "outputs": [
+              "{options.outputPath}"
+            ],
+            "options": {
+              "stylePreprocessorOptions": {
+                "includePaths": [
+                  "libs/shared/ui-kit/src/lib/styles"
+                ]
+              },
+              "outputPath": "dist/apps/auth",
+              "index": "apps/auth/src/index.html",
+              "main": "apps/auth/src/main.ts",
+              "polyfills": [
+                "zone.js"
+              ],
+              "tsConfig": "apps/auth/tsconfig.app.json",
+              "inlineStyleLanguage": "scss",
+              "preserveSymlinks": true,
+              "assets": [
+                {
+                  "glob": "**/*",
+                  "input": "apps/auth/public"
+                }
+              ],
+              "styles": [
+                "apps/auth/src/styles.scss"
+              ],
+              "customWebpackConfig": {
+                "path": "apps/auth/webpack.config.ts"
+              }
+            },
+            "configurations": {
+              "production": {
+                "budgets": [
+                  {
+                    "type": "initial",
+                    "maximumWarning": "500kb",
+                    "maximumError": "1mb"
+                  },
+                  {
+                    "type": "anyComponentStyle",
+                    "maximumWarning": "4kb",
+                    "maximumError": "8kb"
+                  }
+                ],
+                "outputHashing": "all",
+                "customWebpackConfig": {
+                  "path": "apps/auth/webpack.prod.config.ts"
+                }
+              },
+              "development": {
+                "buildOptimizer": false,
+                "optimization": false,
+                "vendorChunk": true,
+                "extractLicenses": false,
+                "sourceMap": true,
+                "namedChunks": true
+              }
+            },
+            "defaultConfiguration": "production",
+            "parallelism": true
+          },
+          "serve": {
+            "continuous": true,
+            "executor": "@nx/angular:dev-server",
+            "options": {
+              "port": 4201,
+              "publicHost": "http://localhost:4201",
+              "proxyConfig": "apps/auth/proxy.conf.json",
+              "headers": {
+                "Access-Control-Allow-Origin": "*"
+              }
+            },
+            "configurations": {
+              "production": {
+                "buildTarget": "auth:build:production"
+              },
+              "development": {
+                "buildTarget": "auth:build:development"
+              }
+            },
+            "defaultConfiguration": "development",
+            "dependsOn": [
+              "shell:serve"
+            ],
+            "parallelism": true
+          },
+          "extract-i18n": {
+            "executor": "@angular-devkit/build-angular:extract-i18n",
+            "options": {
+              "buildTarget": "auth:build"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "lint": {
+            "executor": "@nx/eslint:lint",
+            "configurations": {},
+            "options": {},
+            "parallelism": true
+          },
+          "test": {
+            "executor": "@nx/vite:test",
+            "outputs": [
+              "{options.reportsDirectory}"
+            ],
+            "options": {
+              "reportsDirectory": "../../coverage/apps/auth"
+            },
+            "configurations": {},
+            "parallelism": true
+          },
+          "serve-static": {
+            "continuous": true,
+            "executor": "@nx/web:file-server",
+            "defaultConfiguration": "production",
+            "options": {
+              "buildTarget": "auth:build",
+              "port": 4201,
+              "watch": false
+            },
+            "configurations": {
+              "development": {
+                "buildTarget": "auth:build:development"
+              },
+              "production": {
+                "buildTarget": "auth:build:production"
+              }
+            },
+            "parallelism": true
+          }
+        },
+        "implicitDependencies": []
+      }
+    }
+  },
+  "externalNodes": {},
+  "dependencies": {
+    "data-access": [],
+    "ui-kit": [],
+    "feature-auth": [],
+    "i18n": [],
+    "env": [],
+    "sample-e2e": [
+      {
+        "source": "sample-e2e",
+        "target": "sample",
+        "type": "implicit"
+      }
+    ],
+    "sample-mfe": [],
+    "shell-e2e": [
+      {
+        "source": "shell-e2e",
+        "target": "shell",
+        "type": "implicit"
+      }
+    ],
+    "auth-e2e": [
+      {
+        "source": "auth-e2e",
+        "target": "auth",
+        "type": "implicit"
+      }
+    ],
+    "sample": [],
+    "shell": [],
+    "auth": []
+  },
+  "version": "6.0",
+  "errors": [],
+  "computedAt": 1769076458050
+}

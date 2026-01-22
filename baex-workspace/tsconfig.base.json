@@ -1,0 +1,30 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "ES2022",
+    "module": "esnext",
+    "lib": ["ES2022", "dom"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@babel/runtime/*": ["node_modules/@babel/runtime/*"],
+      "@baexpress/data-access": ["libs/shared/data-access/src/index.ts"],
+      "@baexpress/env": ["libs/shared/env/src/index.ts"],
+      "@baexpress/feature-auth": ["libs/feature-auth/src/index.ts"],
+      "@baexpress/i18n": ["libs/shared/i18n/src/index.ts"],
+      "@baexpress/sample-mfe": ["libs/sample-mfe/src/index.ts"],
+      "@baexpress/ui-kit": ["libs/shared/ui-kit/src/index.ts"],
+      "auth/Routes": ["apps/auth/src/app/remote-entry/entry.routes.ts"],
+      "sample/Routes": ["apps/sample/src/app/remote-entry/entry.routes.ts"]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}

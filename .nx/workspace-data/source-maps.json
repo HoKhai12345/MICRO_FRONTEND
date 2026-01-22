@@ -1,0 +1,1346 @@
+{
+  "baex-workspace/apps/auth": {
+    "root": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "prefix": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.defaultConfiguration": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.stylePreprocessorOptions": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.outputPath": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.index": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.main": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.polyfills": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.tsConfig": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.inlineStyleLanguage": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.preserveSymlinks": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.assets": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.styles": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.customWebpackConfig": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.production": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.production.budgets": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.production.outputHashing": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.production.customWebpackConfig": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.buildOptimizer": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.optimization": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.vendorChunk": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.extractLicenses": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.sourceMap": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.namedChunks": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.continuous": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.defaultConfiguration": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.dependsOn": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.port": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.publicHost": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.proxyConfig": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.headers": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.production": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.production.buildTarget": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.development": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.development.buildTarget": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.extract-i18n": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.extract-i18n.executor": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.extract-i18n.options": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.extract-i18n.options.buildTarget": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.outputs": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.reportsDirectory": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.continuous": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.executor": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.defaultConfiguration": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.options": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.configurations": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.options.buildTarget": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.options.port": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.options.watch": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.configurations.development": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.configurations.development.buildTarget": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.configurations.production": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.configurations.production.buildTarget": [
+      "baex-workspace/apps/auth/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "baex-workspace/apps/auth-e2e": {
+    "root": [
+      "baex-workspace/apps/auth-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "baex-workspace/apps/auth-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "baex-workspace/apps/auth-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "baex-workspace/apps/auth-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "baex-workspace/apps/auth-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "// targets": [
+      "baex-workspace/apps/auth-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies": [
+      "baex-workspace/apps/auth-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies.auth": [
+      "baex-workspace/apps/auth-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "baex-workspace/apps/auth-e2e/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "baex-workspace/apps/sample": {
+    "root": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "prefix": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.defaultConfiguration": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.outputPath": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.index": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.main": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.polyfills": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.tsConfig": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.inlineStyleLanguage": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.assets": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.styles": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.customWebpackConfig": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.production": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.production.budgets": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.production.outputHashing": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.production.customWebpackConfig": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.buildOptimizer": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.optimization": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.vendorChunk": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.extractLicenses": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.sourceMap": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.namedChunks": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.continuous": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.defaultConfiguration": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.dependsOn": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.port": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.publicHost": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.production": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.production.buildTarget": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.development": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.development.buildTarget": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.extract-i18n": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.extract-i18n.executor": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.extract-i18n.options": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.extract-i18n.options.buildTarget": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.outputs": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.reportsDirectory": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.continuous": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.executor": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.defaultConfiguration": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.options": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.configurations": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.options.buildTarget": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.options.port": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.options.watch": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.configurations.development": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.configurations.development.buildTarget": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.configurations.production": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.configurations.production.buildTarget": [
+      "baex-workspace/apps/sample/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "baex-workspace/apps/sample-e2e": {
+    "root": [
+      "baex-workspace/apps/sample-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "baex-workspace/apps/sample-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "baex-workspace/apps/sample-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "baex-workspace/apps/sample-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "baex-workspace/apps/sample-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "// targets": [
+      "baex-workspace/apps/sample-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies": [
+      "baex-workspace/apps/sample-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies.sample": [
+      "baex-workspace/apps/sample-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "baex-workspace/apps/sample-e2e/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "baex-workspace/apps/shell": {
+    "root": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "prefix": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.defaultConfiguration": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.stylePreprocessorOptions": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.outputPath": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.index": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.main": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.polyfills": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.tsConfig": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.inlineStyleLanguage": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.assets": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.styles": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.customWebpackConfig": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.production": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.production.budgets": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.production.outputHashing": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.production.customWebpackConfig": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.buildOptimizer": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.optimization": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.vendorChunk": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.extractLicenses": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.sourceMap": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.namedChunks": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.continuous": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.defaultConfiguration": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.port": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.publicHost": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.proxyConfig": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.headers": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.production": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.production.buildTarget": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.development": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.development.buildTarget": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.extract-i18n": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.extract-i18n.executor": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.extract-i18n.options": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.extract-i18n.options.buildTarget": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.outputs": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.reportsDirectory": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.continuous": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.executor": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.options": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.options.buildTarget": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.options.port": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve-static.options.spa": [
+      "baex-workspace/apps/shell/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "baex-workspace/apps/shell-e2e": {
+    "root": [
+      "baex-workspace/apps/shell-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "baex-workspace/apps/shell-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "baex-workspace/apps/shell-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "baex-workspace/apps/shell-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "baex-workspace/apps/shell-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "// targets": [
+      "baex-workspace/apps/shell-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies": [
+      "baex-workspace/apps/shell-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies.shell": [
+      "baex-workspace/apps/shell-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "baex-workspace/apps/shell-e2e/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "baex-workspace/libs/feature-auth": {
+    "root": [
+      "baex-workspace/libs/feature-auth/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "baex-workspace/libs/feature-auth/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "baex-workspace/libs/feature-auth/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "baex-workspace/libs/feature-auth/project.json",
+      "nx/core/project-json"
+    ],
+    "prefix": [
+      "baex-workspace/libs/feature-auth/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "baex-workspace/libs/feature-auth/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "baex-workspace/libs/feature-auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "baex-workspace/libs/feature-auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "baex-workspace/libs/feature-auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "baex-workspace/libs/feature-auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.outputs": [
+      "baex-workspace/libs/feature-auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "baex-workspace/libs/feature-auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.reportsDirectory": [
+      "baex-workspace/libs/feature-auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "baex-workspace/libs/feature-auth/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "baex-workspace/libs/feature-auth/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "baex-workspace/libs/sample-mfe": {
+    "root": [
+      "baex-workspace/libs/sample-mfe/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "baex-workspace/libs/sample-mfe/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "baex-workspace/libs/sample-mfe/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "baex-workspace/libs/sample-mfe/project.json",
+      "nx/core/project-json"
+    ],
+    "prefix": [
+      "baex-workspace/libs/sample-mfe/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "baex-workspace/libs/sample-mfe/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "baex-workspace/libs/sample-mfe/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "baex-workspace/libs/sample-mfe/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "baex-workspace/libs/sample-mfe/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "baex-workspace/libs/sample-mfe/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.outputs": [
+      "baex-workspace/libs/sample-mfe/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "baex-workspace/libs/sample-mfe/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.reportsDirectory": [
+      "baex-workspace/libs/sample-mfe/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "baex-workspace/libs/sample-mfe/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "baex-workspace/libs/sample-mfe/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "baex-workspace/libs/shared/data-access": {
+    "root": [
+      "baex-workspace/libs/shared/data-access/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "baex-workspace/libs/shared/data-access/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "baex-workspace/libs/shared/data-access/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "baex-workspace/libs/shared/data-access/project.json",
+      "nx/core/project-json"
+    ],
+    "prefix": [
+      "baex-workspace/libs/shared/data-access/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "baex-workspace/libs/shared/data-access/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "baex-workspace/libs/shared/data-access/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "baex-workspace/libs/shared/data-access/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "baex-workspace/libs/shared/data-access/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "baex-workspace/libs/shared/data-access/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.outputs": [
+      "baex-workspace/libs/shared/data-access/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "baex-workspace/libs/shared/data-access/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.reportsDirectory": [
+      "baex-workspace/libs/shared/data-access/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "baex-workspace/libs/shared/data-access/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "baex-workspace/libs/shared/data-access/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "baex-workspace/libs/shared/env": {
+    "root": [
+      "baex-workspace/libs/shared/env/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "baex-workspace/libs/shared/env/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "baex-workspace/libs/shared/env/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "baex-workspace/libs/shared/env/project.json",
+      "nx/core/project-json"
+    ],
+    "prefix": [
+      "baex-workspace/libs/shared/env/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "baex-workspace/libs/shared/env/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "baex-workspace/libs/shared/env/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "baex-workspace/libs/shared/env/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "baex-workspace/libs/shared/env/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "baex-workspace/libs/shared/env/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.outputs": [
+      "baex-workspace/libs/shared/env/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "baex-workspace/libs/shared/env/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.reportsDirectory": [
+      "baex-workspace/libs/shared/env/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "baex-workspace/libs/shared/env/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "baex-workspace/libs/shared/env/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "baex-workspace/libs/shared/i18n": {
+    "root": [
+      "baex-workspace/libs/shared/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "baex-workspace/libs/shared/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "baex-workspace/libs/shared/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "baex-workspace/libs/shared/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "prefix": [
+      "baex-workspace/libs/shared/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "baex-workspace/libs/shared/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "baex-workspace/libs/shared/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "baex-workspace/libs/shared/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "baex-workspace/libs/shared/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "baex-workspace/libs/shared/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.outputs": [
+      "baex-workspace/libs/shared/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "baex-workspace/libs/shared/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.reportsDirectory": [
+      "baex-workspace/libs/shared/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "baex-workspace/libs/shared/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "baex-workspace/libs/shared/i18n/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "baex-workspace/libs/shared/ui-kit": {
+    "root": [
+      "baex-workspace/libs/shared/ui-kit/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "baex-workspace/libs/shared/ui-kit/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "baex-workspace/libs/shared/ui-kit/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "baex-workspace/libs/shared/ui-kit/project.json",
+      "nx/core/project-json"
+    ],
+    "prefix": [
+      "baex-workspace/libs/shared/ui-kit/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "baex-workspace/libs/shared/ui-kit/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "baex-workspace/libs/shared/ui-kit/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "baex-workspace/libs/shared/ui-kit/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "baex-workspace/libs/shared/ui-kit/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "baex-workspace/libs/shared/ui-kit/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.outputs": [
+      "baex-workspace/libs/shared/ui-kit/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "baex-workspace/libs/shared/ui-kit/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.reportsDirectory": [
+      "baex-workspace/libs/shared/ui-kit/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "baex-workspace/libs/shared/ui-kit/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "baex-workspace/libs/shared/ui-kit/project.json",
+      "nx/core/project-json"
+    ]
+  }
+}

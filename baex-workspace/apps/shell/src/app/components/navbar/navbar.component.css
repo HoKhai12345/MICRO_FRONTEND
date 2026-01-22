@@ -1,0 +1,36 @@
+/* Override Material Expansion Panel styles for Sidebar look */
+::ng-deep .mat-expansion-panel-body {
+  padding: 0 !important;
+}
+
+::ng-deep .mat-expansion-panel-spacing {
+  margin: 0 !important;
+}
+
+/* Hide default expansion indicator and use custom if needed, or style it */
+::ng-deep .mat-expansion-indicator {
+  /* color: var(--text-muted); */
+}
+
+/* Remove border radius from expansion panel to fit sidebar design */
+mat-expansion-panel {
+  border-radius: 0 !important;
+}
+
+/* Custom Scrollbar for the menu list */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(156, 163, 175, 0.5);
+  border-radius: 20px;
+}
+
+.custom-scrollbar:hover::-webkit-scrollbar-thumb {
+  background-color: rgba(156, 163, 175, 0.8);
+}

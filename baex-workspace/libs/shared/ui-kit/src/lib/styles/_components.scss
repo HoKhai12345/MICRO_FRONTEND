@@ -1,0 +1,84 @@
+@use '@angular/material' as mat;
+
+// Ghi đè toàn cục cho các component Angular Material
+
+// 1. Nút Icon Nhỏ (.btn-icon-sm)
+// Dùng cho các nút hành động trong bảng (Sửa, Xóa)
+.btn-icon-sm {
+  &.mat-mdc-icon-button {
+    width: 32px !important;
+    height: 32px !important;
+    padding: 0 !important;
+
+    .mat-icon {
+      font-size: 18px !important;
+      width: 18px !important;
+      height: 18px !important;
+      line-height: 18px !important;
+    }
+
+    // Điều chỉnh kích thước hiệu ứng ripple
+    .mat-mdc-button-touch-target {
+      width: 32px !important;
+      height: 32px !important;
+    }
+  }
+}
+
+// 2. Nút Icon Cực Nhỏ (.btn-icon-xs)
+// Dùng cho các nút rất nhỏ (Copy, Info)
+.btn-icon-xs {
+  &.mat-mdc-icon-button {
+    width: 24px !important;
+    height: 24px !important;
+    padding: 0 !important;
+
+    .mat-icon {
+      font-size: 14px !important;
+      width: 14px !important;
+      height: 14px !important;
+      line-height: 14px !important;
+    }
+
+    .mat-mdc-button-touch-target {
+      width: 24px !important;
+      height: 24px !important;
+    }
+  }
+}
+
+// 3. Form Field Gọn (.density-compact)
+// Dùng cho ô tìm kiếm, bộ lọc để tiết kiệm diện tích
+.density-compact {
+  .mat-mdc-form-field-flex {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    height: 40px;
+    align-items: center;
+  }
+
+  .mat-mdc-text-field-wrapper {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+
+  // Ẩn phần subscript (gợi ý/lỗi) để gọn hơn nếu không cần thiết
+  .mat-mdc-form-field-subscript-wrapper {
+    display: none;
+  }
+}
+
+// 4. Form Field Nền Trắng (.bg-white-field)
+// Dùng khi đặt form field trên nền xám
+.bg-white-field {
+  .mat-mdc-text-field-wrapper {
+    background-color: white !important;
+  }
+}
+
+// 5. Ghi đè toàn cục cho MDC Notched Outline Notch
+// Đảm bảo màu viền notch trong suốt hoặc tùy chỉnh khi cần thiết
+.mdc-notched-outline__notch {
+  border-right: none;
+  border-left: none;
+}

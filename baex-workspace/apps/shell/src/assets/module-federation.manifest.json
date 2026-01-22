@@ -1,0 +1,4 @@
+{
+  "auth": "http://localhost:4201/remoteEntry.mjs,",
+  "sample": "http://localhost:4202/remoteEntry.mjs"
+}

@@ -1,0 +1,70 @@
+[NX v22.4.0 Daemon Client] - 2026-01-22T10:07:37.084Z - [Client] Starting new daemon server in background
+[NX v22.4.0 Daemon Client] - 2026-01-22T10:07:37.095Z - [Client] Waiting for server (max: 6000 attempts, 10ms interval)
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:37.359Z - New daemon starting from: D:\BinhAnh\Project\baexpressv2_fe\.nx\installation\node_modules\nx\src\daemon\server\server.js
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:37.360Z - New daemon __dirname: D:\BinhAnh\Project\baexpressv2_fe\.nx\installation\node_modules\nx\src\daemon\server
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:37.360Z - New daemon nxVersion: 22.4.0
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:37.360Z - New daemon getInstalledNxVersion(): 22.4.0
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:37.364Z - [Server] Starting outdated check interval (20ms)
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:37.365Z - Started listening on: \\.\pipe\nx\C:\Users\khaihq\AppData\Local\Temp\136aa745591d20bf7b50\d.sock
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:37.366Z - [WATCHER]: Subscribed to changes within: D:\BinhAnh\Project\baexpressv2_fe (native)
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:37.367Z - [NX-CONSOLE]: Pulling latest Nx (latest) to check console status...
+Fetching nx...
+[NX v22.4.0 Daemon Client] - 2026-01-22T10:07:37.380Z - [Client] Server available after 18 attempts
+[NX v22.4.0 Daemon Client] - 2026-01-22T10:07:37.381Z - [Client] Daemon server started, pid=19108
+[NX v22.4.0 Daemon Client] - 2026-01-22T10:07:37.381Z - [Messenger] Setting up socket listeners
+[NX v22.4.0 Daemon Client] - 2026-01-22T10:07:37.382Z - [Messenger] listen() complete
+[NX v22.4.0 Daemon Client] - 2026-01-22T10:07:37.386Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v22.4.0 Daemon Client] - 2026-01-22T10:07:37.387Z - [Messenger] Message sent
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:37.692Z - Established a connection. Number of open connections: 1
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:37.693Z - Established a connection. Number of open connections: 2
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:37.694Z - Closed a connection. Number of open connections: 1
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:37.714Z - Received raw message of length 32
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:37.714Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:37.714Z - [REQUEST]: Client Request for Project Graph Received
+Time for 'plugin worker 10924 code loading' 15.764600000000002
+Time for 'plugin worker 9828 code loading' 7.2315000000000005
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:37.965Z - Time taken for 'Load Nx Plugin: D:\BinhAnh\Project\baexpressv2_fe\.nx\installation\node_modules\nx\src\plugins\project-json\build-nodes\project-json' 304.3960000000001ms
+Time for 'plugin worker 19464 code loading' 11.542299999999997
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:37.966Z - Time taken for 'Load Nx Plugin: D:\BinhAnh\Project\baexpressv2_fe\.nx\installation\node_modules\nx\src\plugins\js' 307.0496999999999ms
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.011Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.011Z - [REQUEST]: 
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.011Z - [REQUEST]: 
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.012Z - Reusing in-memory cached project graph because no files changed.
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.017Z - Time taken for 'loadDefaultNxPlugins' 351.7079ms
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 0.17130000000003065
+Time for 'nx/core/package-json:createNodes' 0.7436999999999898
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.047Z - Time taken for 'build-project-configs' 19.230600000000095ms
+Time for 'nx/core/project-json:createNodes' 1.4139999999999873
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.049Z - [SYNC]: collect registered sync generators
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.054Z - Wrote project graph cache to D:\BinhAnh\Project\baexpressv2_fe\.nx\workspace-data\project-graph.json
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.054Z - Serializing response for REQUEST_PROJECT_GRAPH message in json mode
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.054Z - Responding to REQUEST_PROJECT_GRAPH message
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.054Z - [REQUEST]: Responding to the client. project-graph
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.054Z - Time taken for 'total for creating and serializing project graph' 339.60429999999997ms
+Time for 'build typescript dependencies' 0.3937000000000239
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.054Z - Done responding to the client project-graph
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.054Z - Handled json message REQUEST_PROJECT_GRAPH. Handling time: 340. Response time: 0.
+[NX v22.4.0 Daemon Client] - 2026-01-22T10:07:38.054Z - [Messenger] Received message, length: 43815
+[NX v22.4.0 Daemon Client] - 2026-01-22T10:07:38.057Z - [Messenger] Sending message type: PRE_TASKS_EXECUTION
+[NX v22.4.0 Daemon Client] - 2026-01-22T10:07:38.058Z - [Messenger] Message sent
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.058Z - Received raw message of length 300
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.058Z - Received json message of type PRE_TASKS_EXECUTION
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.059Z - Serializing response for PRE_TASKS_EXECUTION message in json mode
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.059Z - Responding to PRE_TASKS_EXECUTION message
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.059Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.059Z - Time taken for 'preTasksExecution' 0.7287999999999784ms
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.060Z - Done responding to the client handleRunPreTasksExecution
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.060Z - Handled json message PRE_TASKS_EXECUTION. Handling time: 1. Response time: 1.
+[NX v22.4.0 Daemon Client] - 2026-01-22T10:07:38.059Z - [Messenger] Received message, length: 2
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:38.104Z - Closed a connection. Number of open connections: 0
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:42.111Z - [NX-CONSOLE]: Successfully pulled latest Nx to C:\Users\khaihq\AppData\Local\Temp\tmp-19108-NxCYcm0IAc1K
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:42.280Z - [NX-CONSOLE]: Using local implementation (NX_USE_LOCAL=true or inner call)
+DEBUG nx::native::ide::install: Detected editor: Unknown
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:07:42.281Z - [NX-CONSOLE]: Console status check completed, shouldPrompt: false
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:08:20.405Z - [WATCHER]: Processing file changes in outputs
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:08:20.406Z - [WATCHER]: baex-workspace/.gitignore was modified
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:08:20.406Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:08:20.406Z - [WATCHER]: Stopping the watcher for D:\BinhAnh\Project\baexpressv2_fe (sources)
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:08:20.406Z - [WATCHER]: Stopping the watcher for D:\BinhAnh\Project\baexpressv2_fe (outputs)
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:08:20.407Z - [NX-CONSOLE]: Cleaning up latest Nx installation from C:\Users\khaihq\AppData\Local\Temp\tmp-19108-NxCYcm0IAc1K
+[NX v22.4.0 Daemon Server] - 2026-01-22T10:08:20.407Z - Server stopped because: "Stopping the daemon the set of ignored files changed (native)"

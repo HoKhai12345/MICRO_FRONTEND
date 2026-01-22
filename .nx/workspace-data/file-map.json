@@ -1,0 +1,917 @@
+{
+  "version": "6.0",
+  "nxVersion": "22.4.0",
+  "pathMappings": {},
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": ".DS_Store",
+        "hash": "16358688521574266484"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "12990309872111536764"
+      },
+      {
+        "file": ".idea/.gitignore",
+        "hash": "17491697761739316110"
+      },
+      {
+        "file": ".idea/baexpressv2_fe.iml",
+        "hash": "5699621005488057708"
+      },
+      {
+        "file": ".idea/inspectionProfiles/Project_Default.xml",
+        "hash": "10844370024618559707"
+      },
+      {
+        "file": ".idea/jsLinters/eslint.xml",
+        "hash": "3910601925630749546"
+      },
+      {
+        "file": ".idea/misc.xml",
+        "hash": "3936918653488654955"
+      },
+      {
+        "file": ".idea/modules.xml",
+        "hash": "1112810703196555221"
+      },
+      {
+        "file": ".idea/prettier.xml",
+        "hash": "4097425206230035273"
+      },
+      {
+        "file": ".idea/vcs.xml",
+        "hash": "6920044860539353497"
+      },
+      {
+        "file": ".idea/watcherTasks.xml",
+        "hash": "14800392584488157890"
+      },
+      {
+        "file": ".nx/nxw.js",
+        "hash": "11301648124127104610"
+      },
+      {
+        "file": "baex-workspace/.browserslistrc",
+        "hash": "16961991506301506058"
+      },
+      {
+        "file": "baex-workspace/.editorconfig",
+        "hash": "11532813898455409296"
+      },
+      {
+        "file": "baex-workspace/.gitignore",
+        "hash": "8943666596681959351"
+      },
+      {
+        "file": "baex-workspace/.husky/commit-msg",
+        "hash": "18106832153434110679"
+      },
+      {
+        "file": "baex-workspace/.husky/pre-commit",
+        "hash": "11344997323736736338"
+      },
+      {
+        "file": "baex-workspace/.prettierignore",
+        "hash": "12269743867629339573"
+      },
+      {
+        "file": "baex-workspace/.prettierrc",
+        "hash": "6820402234827505055"
+      },
+      {
+        "file": "baex-workspace/.vscode/extensions.json",
+        "hash": "4714280229428094876"
+      },
+      {
+        "file": "baex-workspace/AGENTS.md",
+        "hash": "17354923594854581319"
+      },
+      {
+        "file": "baex-workspace/Dockerfile",
+        "hash": "7843784051294652117"
+      },
+      {
+        "file": "baex-workspace/README.md",
+        "hash": "8105961113681520342"
+      },
+      {
+        "file": "baex-workspace/Structure.md",
+        "hash": "1335472535833715566"
+      },
+      {
+        "file": "baex-workspace/commitlint.config.js",
+        "hash": "14526718775531674548"
+      },
+      {
+        "file": "baex-workspace/docker-compose.yml",
+        "hash": "17385624437143892578"
+      },
+      {
+        "file": "baex-workspace/eslint.config.mjs",
+        "hash": "10351664900439759001"
+      },
+      {
+        "file": "baex-workspace/nginx.conf",
+        "hash": "6532147120823133900"
+      },
+      {
+        "file": "baex-workspace/nx.json",
+        "hash": "5141631971829051480"
+      },
+      {
+        "file": "baex-workspace/package-lock.json",
+        "hash": "11825399143879862853"
+      },
+      {
+        "file": "baex-workspace/package.json",
+        "hash": "1638427037569173834"
+      },
+      {
+        "file": "baex-workspace/tailwind.config.js",
+        "hash": "6697599408792076510"
+      },
+      {
+        "file": "baex-workspace/tsconfig.base.json",
+        "hash": "14727931483805793574"
+      },
+      {
+        "file": "baex-workspace/vitest.workspace.ts",
+        "hash": "382902831997169314"
+      },
+      {
+        "file": "nx",
+        "hash": "8108031838021157773"
+      },
+      {
+        "file": "nx.bat",
+        "hash": "16119536321561623970"
+      },
+      {
+        "file": "nx.json",
+        "hash": "3921367128019242890"
+      }
+    ],
+    "projectFileMap": {
+      "i18n": [
+        {
+          "file": "baex-workspace/libs/shared/i18n/README.md",
+          "hash": "14747589751709144931"
+        },
+        {
+          "file": "baex-workspace/libs/shared/i18n/eslint.config.mjs",
+          "hash": "2398396891847188576"
+        },
+        {
+          "file": "baex-workspace/libs/shared/i18n/project.json",
+          "hash": "5444007719383088056"
+        },
+        {
+          "file": "baex-workspace/libs/shared/i18n/src/index.ts",
+          "hash": "9846870638675217862"
+        },
+        {
+          "file": "baex-workspace/libs/shared/i18n/src/lib/loaders/unified-loader.ts",
+          "hash": "18435274692478365319"
+        },
+        {
+          "file": "baex-workspace/libs/shared/i18n/src/lib/services/language.service.ts",
+          "hash": "15602076597675125575"
+        },
+        {
+          "file": "baex-workspace/libs/shared/i18n/src/test-setup.ts",
+          "hash": "13958101226034237113"
+        },
+        {
+          "file": "baex-workspace/libs/shared/i18n/tsconfig.json",
+          "hash": "13430408849343157852"
+        },
+        {
+          "file": "baex-workspace/libs/shared/i18n/tsconfig.lib.json",
+          "hash": "4335457317289508738"
+        },
+        {
+          "file": "baex-workspace/libs/shared/i18n/tsconfig.spec.json",
+          "hash": "5782639815746378952"
+        },
+        {
+          "file": "baex-workspace/libs/shared/i18n/vite.config.mts",
+          "hash": "12115910695998520367"
+        }
+      ],
+      "ui-kit": [
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/README.md",
+          "hash": "7182535353040760464"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/eslint.config.mjs",
+          "hash": "2398396891847188576"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/project.json",
+          "hash": "14832124549483250788"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/src/index.ts",
+          "hash": "8165269470789549385"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/src/lib/components/confirm-dialog/confirm-dialog.component.ts",
+          "hash": "17292565266169252336"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/src/lib/map-libre/map-libre.component.css",
+          "hash": "7544597184974041485"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/src/lib/map-libre/map-libre.component.html",
+          "hash": "13925855858816506144"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/src/lib/map-libre/map-libre.component.spec.ts",
+          "hash": "15655530774149515132"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/src/lib/map-libre/map-libre.component.ts",
+          "hash": "940593293663672065"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/src/lib/not-found/not-found.component.css",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/src/lib/not-found/not-found.component.html",
+          "hash": "10765899552441595038"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/src/lib/not-found/not-found.component.spec.ts",
+          "hash": "16279426729236530529"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/src/lib/not-found/not-found.component.ts",
+          "hash": "5029559031081575108"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/src/lib/services/theme.service.ts",
+          "hash": "9516415969421687546"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/src/lib/styles/_components.scss",
+          "hash": "3711690496384051450"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/src/lib/styles/_mixins.scss",
+          "hash": "6316732008855766004"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/src/lib/styles/_theme.scss",
+          "hash": "17909413892477181682"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/src/lib/styles/_variables.scss",
+          "hash": "14356382850320617169"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/src/lib/styles/tailwind.scss",
+          "hash": "10582656168007810803"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/src/test-setup.ts",
+          "hash": "13958101226034237113"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/tsconfig.json",
+          "hash": "13430408849343157852"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/tsconfig.lib.json",
+          "hash": "4335457317289508738"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/tsconfig.spec.json",
+          "hash": "5782639815746378952"
+        },
+        {
+          "file": "baex-workspace/libs/shared/ui-kit/vite.config.mts",
+          "hash": "9772444475293897313"
+        }
+      ],
+      "sample-e2e": [
+        {
+          "file": "baex-workspace/apps/sample-e2e/eslint.config.mjs",
+          "hash": "16243282764819368173"
+        },
+        {
+          "file": "baex-workspace/apps/sample-e2e/playwright.config.ts",
+          "hash": "11377638331018315652"
+        },
+        {
+          "file": "baex-workspace/apps/sample-e2e/project.json",
+          "hash": "5749020057353320254"
+        },
+        {
+          "file": "baex-workspace/apps/sample-e2e/src/example.spec.ts",
+          "hash": "1909365745453809229"
+        },
+        {
+          "file": "baex-workspace/apps/sample-e2e/tsconfig.json",
+          "hash": "17724039105515471508"
+        }
+      ],
+      "feature-auth": [
+        {
+          "file": "baex-workspace/libs/feature-auth/README.md",
+          "hash": "13939964398696265186"
+        },
+        {
+          "file": "baex-workspace/libs/feature-auth/eslint.config.mjs",
+          "hash": "18087596490542984526"
+        },
+        {
+          "file": "baex-workspace/libs/feature-auth/project.json",
+          "hash": "8091861591060066905"
+        },
+        {
+          "file": "baex-workspace/libs/feature-auth/src/index.ts",
+          "hash": "12955642048515055887"
+        },
+        {
+          "file": "baex-workspace/libs/feature-auth/src/lib/login/login.component.html",
+          "hash": "3791174342984293871"
+        },
+        {
+          "file": "baex-workspace/libs/feature-auth/src/lib/login/login.component.scss",
+          "hash": "162651853678434832"
+        },
+        {
+          "file": "baex-workspace/libs/feature-auth/src/lib/login/login.component.spec.ts",
+          "hash": "16920903123536965602"
+        },
+        {
+          "file": "baex-workspace/libs/feature-auth/src/lib/login/login.component.ts",
+          "hash": "9826757802422377845"
+        },
+        {
+          "file": "baex-workspace/libs/feature-auth/src/test-setup.ts",
+          "hash": "13958101226034237113"
+        },
+        {
+          "file": "baex-workspace/libs/feature-auth/tsconfig.json",
+          "hash": "17678799981200437276"
+        },
+        {
+          "file": "baex-workspace/libs/feature-auth/tsconfig.lib.json",
+          "hash": "16513718836802197717"
+        },
+        {
+          "file": "baex-workspace/libs/feature-auth/tsconfig.spec.json",
+          "hash": "11854603502236646462"
+        },
+        {
+          "file": "baex-workspace/libs/feature-auth/vite.config.mts",
+          "hash": "12626571610997659433"
+        }
+      ],
+      "auth-e2e": [
+        {
+          "file": "baex-workspace/apps/auth-e2e/eslint.config.mjs",
+          "hash": "16243282764819368173"
+        },
+        {
+          "file": "baex-workspace/apps/auth-e2e/playwright.config.ts",
+          "hash": "12764960550249454498"
+        },
+        {
+          "file": "baex-workspace/apps/auth-e2e/project.json",
+          "hash": "5368516699716178439"
+        },
+        {
+          "file": "baex-workspace/apps/auth-e2e/src/example.spec.ts",
+          "hash": "1909365745453809229"
+        },
+        {
+          "file": "baex-workspace/apps/auth-e2e/tsconfig.json",
+          "hash": "17724039105515471508"
+        }
+      ],
+      "data-access": [
+        {
+          "file": "baex-workspace/libs/shared/data-access/README.md",
+          "hash": "12176904939182387489"
+        },
+        {
+          "file": "baex-workspace/libs/shared/data-access/eslint.config.mjs",
+          "hash": "2398396891847188576"
+        },
+        {
+          "file": "baex-workspace/libs/shared/data-access/project.json",
+          "hash": "813830936042603210"
+        },
+        {
+          "file": "baex-workspace/libs/shared/data-access/src/index.ts",
+          "hash": "3401394955833602485"
+        },
+        {
+          "file": "baex-workspace/libs/shared/data-access/src/lib/auth/auth.guard.ts",
+          "hash": "9517657821557324517"
+        },
+        {
+          "file": "baex-workspace/libs/shared/data-access/src/lib/auth/auth.interceptor.ts",
+          "hash": "9560504089529771318"
+        },
+        {
+          "file": "baex-workspace/libs/shared/data-access/src/lib/auth/auth.service.ts",
+          "hash": "8602528980503621779"
+        },
+        {
+          "file": "baex-workspace/libs/shared/data-access/src/lib/auth/models/auth.model.ts",
+          "hash": "13354824470366099654"
+        },
+        {
+          "file": "baex-workspace/libs/shared/data-access/src/lib/base/api.service.ts",
+          "hash": "14594613115325087020"
+        },
+        {
+          "file": "baex-workspace/libs/shared/data-access/src/lib/interceptors/api.interceptor.ts",
+          "hash": "10429134772083107215"
+        },
+        {
+          "file": "baex-workspace/libs/shared/data-access/src/lib/map/google-tile.service.ts",
+          "hash": "1337093259832715450"
+        },
+        {
+          "file": "baex-workspace/libs/shared/data-access/src/test-setup.ts",
+          "hash": "13958101226034237113"
+        },
+        {
+          "file": "baex-workspace/libs/shared/data-access/tsconfig.json",
+          "hash": "13430408849343157852"
+        },
+        {
+          "file": "baex-workspace/libs/shared/data-access/tsconfig.lib.json",
+          "hash": "4335457317289508738"
+        },
+        {
+          "file": "baex-workspace/libs/shared/data-access/tsconfig.spec.json",
+          "hash": "5782639815746378952"
+        },
+        {
+          "file": "baex-workspace/libs/shared/data-access/vite.config.mts",
+          "hash": "13606482873310620050"
+        }
+      ],
+      "env": [
+        {
+          "file": "baex-workspace/libs/shared/env/README.md",
+          "hash": "15696629201187161385"
+        },
+        {
+          "file": "baex-workspace/libs/shared/env/eslint.config.mjs",
+          "hash": "2398396891847188576"
+        },
+        {
+          "file": "baex-workspace/libs/shared/env/project.json",
+          "hash": "3289623605574299819"
+        },
+        {
+          "file": "baex-workspace/libs/shared/env/src/index.ts",
+          "hash": "13131435811860634285"
+        },
+        {
+          "file": "baex-workspace/libs/shared/env/src/lib/environment.prod.ts",
+          "hash": "32522563558553295"
+        },
+        {
+          "file": "baex-workspace/libs/shared/env/src/lib/environment.ts",
+          "hash": "18143591187139249990"
+        },
+        {
+          "file": "baex-workspace/libs/shared/env/src/test-setup.ts",
+          "hash": "13958101226034237113"
+        },
+        {
+          "file": "baex-workspace/libs/shared/env/tsconfig.json",
+          "hash": "13430408849343157852"
+        },
+        {
+          "file": "baex-workspace/libs/shared/env/tsconfig.lib.json",
+          "hash": "4335457317289508738"
+        },
+        {
+          "file": "baex-workspace/libs/shared/env/tsconfig.spec.json",
+          "hash": "5782639815746378952"
+        },
+        {
+          "file": "baex-workspace/libs/shared/env/vite.config.mts",
+          "hash": "13784099632838475869"
+        }
+      ],
+      "shell-e2e": [
+        {
+          "file": "baex-workspace/apps/shell-e2e/eslint.config.mjs",
+          "hash": "16243282764819368173"
+        },
+        {
+          "file": "baex-workspace/apps/shell-e2e/playwright.config.ts",
+          "hash": "13765175838849107087"
+        },
+        {
+          "file": "baex-workspace/apps/shell-e2e/project.json",
+          "hash": "8654727142279714066"
+        },
+        {
+          "file": "baex-workspace/apps/shell-e2e/src/example.spec.ts",
+          "hash": "1909365745453809229"
+        },
+        {
+          "file": "baex-workspace/apps/shell-e2e/tsconfig.json",
+          "hash": "17724039105515471508"
+        }
+      ],
+      "sample-mfe": [
+        {
+          "file": "baex-workspace/libs/sample-mfe/README.md",
+          "hash": "10590326951399709947"
+        },
+        {
+          "file": "baex-workspace/libs/sample-mfe/eslint.config.mjs",
+          "hash": "18087596490542984526"
+        },
+        {
+          "file": "baex-workspace/libs/sample-mfe/project.json",
+          "hash": "2901245839860672939"
+        },
+        {
+          "file": "baex-workspace/libs/sample-mfe/src/index.ts",
+          "hash": "15227940947529349472"
+        },
+        {
+          "file": "baex-workspace/libs/sample-mfe/src/lib/map-sample/map-sample.component.css",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "baex-workspace/libs/sample-mfe/src/lib/map-sample/map-sample.component.html",
+          "hash": "10375132446541539606"
+        },
+        {
+          "file": "baex-workspace/libs/sample-mfe/src/lib/map-sample/map-sample.component.spec.ts",
+          "hash": "5401413423642254388"
+        },
+        {
+          "file": "baex-workspace/libs/sample-mfe/src/lib/map-sample/map-sample.component.ts",
+          "hash": "1375749897641519464"
+        },
+        {
+          "file": "baex-workspace/libs/sample-mfe/src/test-setup.ts",
+          "hash": "13958101226034237113"
+        },
+        {
+          "file": "baex-workspace/libs/sample-mfe/tsconfig.json",
+          "hash": "6779681241254082393"
+        },
+        {
+          "file": "baex-workspace/libs/sample-mfe/tsconfig.lib.json",
+          "hash": "16513718836802197717"
+        },
+        {
+          "file": "baex-workspace/libs/sample-mfe/tsconfig.spec.json",
+          "hash": "11854603502236646462"
+        },
+        {
+          "file": "baex-workspace/libs/sample-mfe/vite.config.mts",
+          "hash": "12055744376403307894"
+        }
+      ],
+      "sample": [
+        {
+          "file": "baex-workspace/apps/sample/eslint.config.mjs",
+          "hash": "4022437926435226564"
+        },
+        {
+          "file": "baex-workspace/apps/sample/module-federation.config.ts",
+          "hash": "9125489067380215929"
+        },
+        {
+          "file": "baex-workspace/apps/sample/project.json",
+          "hash": "4650731576162071417"
+        },
+        {
+          "file": "baex-workspace/apps/sample/public/favicon.ico",
+          "hash": "9303420814833116677"
+        },
+        {
+          "file": "baex-workspace/apps/sample/src/app/app.config.ts",
+          "hash": "16902880155900910598"
+        },
+        {
+          "file": "baex-workspace/apps/sample/src/app/app.routes.ts",
+          "hash": "17814205431434081936"
+        },
+        {
+          "file": "baex-workspace/apps/sample/src/app/remote-entry/entry.routes.ts",
+          "hash": "11145189912942402180"
+        },
+        {
+          "file": "baex-workspace/apps/sample/src/app/remote-entry/entry.ts",
+          "hash": "13748676214250282842"
+        },
+        {
+          "file": "baex-workspace/apps/sample/src/bootstrap.ts",
+          "hash": "6560156183984394825"
+        },
+        {
+          "file": "baex-workspace/apps/sample/src/index.html",
+          "hash": "4996317212479912627"
+        },
+        {
+          "file": "baex-workspace/apps/sample/src/main.ts",
+          "hash": "3495665193403183614"
+        },
+        {
+          "file": "baex-workspace/apps/sample/src/styles.scss",
+          "hash": "2917954890128038984"
+        },
+        {
+          "file": "baex-workspace/apps/sample/src/test-setup.ts",
+          "hash": "13958101226034237113"
+        },
+        {
+          "file": "baex-workspace/apps/sample/tsconfig.app.json",
+          "hash": "17832312593673711636"
+        },
+        {
+          "file": "baex-workspace/apps/sample/tsconfig.json",
+          "hash": "13687033716090009909"
+        },
+        {
+          "file": "baex-workspace/apps/sample/tsconfig.spec.json",
+          "hash": "11854603502236646462"
+        },
+        {
+          "file": "baex-workspace/apps/sample/vite.config.mts",
+          "hash": "13081447728873119064"
+        },
+        {
+          "file": "baex-workspace/apps/sample/webpack.config.ts",
+          "hash": "2909967524472302643"
+        },
+        {
+          "file": "baex-workspace/apps/sample/webpack.prod.config.ts",
+          "hash": "12379603241050974942"
+        }
+      ],
+      "auth": [
+        {
+          "file": "baex-workspace/apps/auth/eslint.config.mjs",
+          "hash": "4022437926435226564"
+        },
+        {
+          "file": "baex-workspace/apps/auth/module-federation.config.ts",
+          "hash": "8192330328498194899"
+        },
+        {
+          "file": "baex-workspace/apps/auth/project.json",
+          "hash": "4724163396936461667"
+        },
+        {
+          "file": "baex-workspace/apps/auth/proxy.conf.json",
+          "hash": "3881464802117596867"
+        },
+        {
+          "file": "baex-workspace/apps/auth/public/favicon.ico",
+          "hash": "9303420814833116677"
+        },
+        {
+          "file": "baex-workspace/apps/auth/src/app/app.config.ts",
+          "hash": "12279013514839509586"
+        },
+        {
+          "file": "baex-workspace/apps/auth/src/app/app.routes.ts",
+          "hash": "17814205431434081936"
+        },
+        {
+          "file": "baex-workspace/apps/auth/src/app/remote-entry/entry.routes.ts",
+          "hash": "16764588381673261853"
+        },
+        {
+          "file": "baex-workspace/apps/auth/src/app/remote-entry/entry.ts",
+          "hash": "6030337933625891519"
+        },
+        {
+          "file": "baex-workspace/apps/auth/src/bootstrap.ts",
+          "hash": "6560156183984394825"
+        },
+        {
+          "file": "baex-workspace/apps/auth/src/index.html",
+          "hash": "11325586011332133381"
+        },
+        {
+          "file": "baex-workspace/apps/auth/src/main.ts",
+          "hash": "3495665193403183614"
+        },
+        {
+          "file": "baex-workspace/apps/auth/src/styles.scss",
+          "hash": "3386629689351071590"
+        },
+        {
+          "file": "baex-workspace/apps/auth/src/test-setup.ts",
+          "hash": "13958101226034237113"
+        },
+        {
+          "file": "baex-workspace/apps/auth/tsconfig.app.json",
+          "hash": "5200145550814311850"
+        },
+        {
+          "file": "baex-workspace/apps/auth/tsconfig.json",
+          "hash": "14864809647682367760"
+        },
+        {
+          "file": "baex-workspace/apps/auth/tsconfig.spec.json",
+          "hash": "11854603502236646462"
+        },
+        {
+          "file": "baex-workspace/apps/auth/vite.config.mts",
+          "hash": "8075655977914401586"
+        },
+        {
+          "file": "baex-workspace/apps/auth/webpack.config.ts",
+          "hash": "2909967524472302643"
+        },
+        {
+          "file": "baex-workspace/apps/auth/webpack.prod.config.ts",
+          "hash": "12379603241050974942"
+        }
+      ],
+      "shell": [
+        {
+          "file": "baex-workspace/apps/shell/eslint.config.mjs",
+          "hash": "4022437926435226564"
+        },
+        {
+          "file": "baex-workspace/apps/shell/module-federation.config.ts",
+          "hash": "14666442841753053592"
+        },
+        {
+          "file": "baex-workspace/apps/shell/project.json",
+          "hash": "18037900326980497606"
+        },
+        {
+          "file": "baex-workspace/apps/shell/proxy.conf.json",
+          "hash": "3881464802117596867"
+        },
+        {
+          "file": "baex-workspace/apps/shell/public/favicon.ico",
+          "hash": "9303420814833116677"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/app/app.config.ts",
+          "hash": "4070172684152756110"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/app/app.html",
+          "hash": "17385897758380840601"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/app/app.routes.ts",
+          "hash": "108258660872900871"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/app/app.scss",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/app/app.spec.ts",
+          "hash": "18176926427906483922"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/app/app.ts",
+          "hash": "11359622138698535831"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/app/components/dashboard/dashboard.component.css",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/app/components/dashboard/dashboard.component.html",
+          "hash": "6289448167366289805"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/app/components/dashboard/dashboard.component.spec.ts",
+          "hash": "5274906222774650292"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/app/components/dashboard/dashboard.component.ts",
+          "hash": "5618425499706696195"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/app/components/header-toolbar/header-toolbar.component.css",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/app/components/header-toolbar/header-toolbar.component.html",
+          "hash": "5028770547285031325"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/app/components/header-toolbar/header-toolbar.component.spec.ts",
+          "hash": "3405818221366357350"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/app/components/header-toolbar/header-toolbar.component.ts",
+          "hash": "109698734439625556"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/app/components/layout/layout.component.html",
+          "hash": "16465589310864403703"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/app/components/layout/layout.component.scss",
+          "hash": "162651853678434832"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/app/components/layout/layout.component.spec.ts",
+          "hash": "1724396492618975124"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/app/components/layout/layout.component.ts",
+          "hash": "13539766328258005253"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/app/components/navbar/navbar.component.css",
+          "hash": "14390200709500282947"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/app/components/navbar/navbar.component.html",
+          "hash": "94987508322348621"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/app/components/navbar/navbar.component.spec.ts",
+          "hash": "8726804886280984777"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/app/components/navbar/navbar.component.ts",
+          "hash": "18292659006486804595"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/assets/i18n/en.json",
+          "hash": "6022606315632429415"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/assets/i18n/vi.json",
+          "hash": "13251289366091340110"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/assets/module-federation.manifest.json",
+          "hash": "5821723707463873248"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/bootstrap.ts",
+          "hash": "17436527127367840298"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/index.html",
+          "hash": "8284491075250359951"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/main.ts",
+          "hash": "4408343251365761154"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/styles.scss",
+          "hash": "13331755698772730583"
+        },
+        {
+          "file": "baex-workspace/apps/shell/src/test-setup.ts",
+          "hash": "13958101226034237113"
+        },
+        {
+          "file": "baex-workspace/apps/shell/tsconfig.app.json",
+          "hash": "7238652056507089052"
+        },
+        {
+          "file": "baex-workspace/apps/shell/tsconfig.json",
+          "hash": "1193382516264052872"
+        },
+        {
+          "file": "baex-workspace/apps/shell/tsconfig.spec.json",
+          "hash": "11854603502236646462"
+        },
+        {
+          "file": "baex-workspace/apps/shell/vite.config.mts",
+          "hash": "2114080305351854958"
+        },
+        {
+          "file": "baex-workspace/apps/shell/webpack.config.ts",
+          "hash": "2909967524472302643"
+        },
+        {
+          "file": "baex-workspace/apps/shell/webpack.prod.config.ts",
+          "hash": "12379603241050974942"
+        }
+      ]
+    }
+  },
+  "externalNodesHash": "3244421341483603138"
+}

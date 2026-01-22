@@ -1,0 +1,34 @@
+@use 'variables' as *;
+@use 'libs/shared/ui-kit/src/lib/styles/tailwind.scss';
+@use '@angular/material' as mat;
+// Import theme chung từ shared library
+@use 'libs/shared/ui-kit/src/lib/styles/theme' as baexpress;
+@use 'libs/shared/ui-kit/src/lib/styles/components';
+@import 'maplibre-gl/dist/maplibre-gl.css';
+
+@include mat.core();
+
+:root {
+  @include theme-css-variables;
+}
+
+// 1. Áp dụng Light Theme làm mặc định
+html {
+  @include mat.all-component-themes(baexpress.$baexpress-light-theme);
+}
+
+// 2. Áp dụng Dark Theme khi class cha có .dark-mode
+.dark-mode {
+  @include mat.all-component-themes(baexpress.$baexpress-dark-theme);
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: $font-main;
+  background-color: $bg-light;
+}
+
+// Các class tiện ích dùng toàn hệ thống
+.text-primary { color: $primary-color; }
+.btn-submit { background: $primary-color; color: white; border: none; padding: 10px 20px; }

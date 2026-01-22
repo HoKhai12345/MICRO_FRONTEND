@@ -1,0 +1,44 @@
+{
+  "LAYOUT": {
+    "SIDEBAR": {
+      "DASHBOARD": "Dashboard",
+      "ADMIN": "Admin",
+      "INVENTORY": "Inventory"
+    },
+    "NAVBAR": {
+      "LOGOUT": "Logout",
+      "PROFILE": "Profile"
+    }
+  },
+  "AUTH": {
+    "LOGIN": {
+      "TITLE": "System Login",
+      "SUBTITLE": "Welcome back!",
+      "USERNAME_LABEL": "Username",
+      "USERNAME_PLACEHOLDER": "Enter username",
+      "PASSWORD_LABEL": "Password",
+      "PASSWORD_PLACEHOLDER": "Enter password",
+      "FORGOT_PASSWORD": "Forgot password?",
+      "BUTTON_LOGIN": "Login",
+      "BUTTON_LOGGING_IN": "Logging in...",
+      "NO_ACCOUNT": "Don't have an account?",
+      "REGISTER_NOW": "Register now",
+      "USERNAME": "Username",
+      "PASSWORD": "Password",
+      "SUBMIT": "Login Now",
+      "ERROR": "Invalid username or password",
+      "ERROR_MISSING_INFO": "Please enter both username and password!",
+      "SUCCESS": "Login successful!",
+      "ERROR_GENERIC": "An error occurred during login."
+    }
+  },
+  "LOGIN": {
+    "CONFIRM_TITLE": "Login Confirmation",
+    "FORCE_LOGOUT_MESSAGE": "Your account is currently logged in on another device. Do you want to logout from that device and login here?",
+    "CONFIRM_OK": "Yes",
+    "CONFIRM_CANCEL": "Cancel"
+  },
+  "COMMON": {
+    "CLOSE": "Close"
+  }
+}

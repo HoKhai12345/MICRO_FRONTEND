@@ -1,0 +1,49 @@
+// libs/shared/ui/src/lib/styles/_variables.scss
+
+// Mixin để định nghĩa CSS Variables cho màu sắc
+@mixin theme-css-variables {
+  /* Bảng màu chính: #013290 */
+  --baexpress-primary-50: #e0e6f2;
+  --baexpress-primary-100: #b3c2de;
+  --baexpress-primary-200: #8099c9;
+  --baexpress-primary-300: #4d70b4;
+  --baexpress-primary-400: #2651a4;
+  --baexpress-primary-500: #013290;
+  --baexpress-primary-600: #012d88;
+  --baexpress-primary-700: #01267d;
+  --baexpress-primary-800: #011f73;
+  --baexpress-primary-900: #001261;
+  --baexpress-primary-A100: #829fff;
+  --baexpress-primary-A200: #4f79ff;
+  --baexpress-primary-A400: #1c53ff;
+  --baexpress-primary-A700: #0240ff;
+
+  /* Độ tương phản chính */
+  --baexpress-primary-contrast-50: #000000;
+  --baexpress-primary-contrast-100: #000000;
+  --baexpress-primary-contrast-200: #000000;
+  --baexpress-primary-contrast-300: #ffffff;
+  --baexpress-primary-contrast-400: #ffffff;
+  --baexpress-primary-contrast-500: #ffffff;
+  --baexpress-primary-contrast-600: #ffffff;
+  --baexpress-primary-contrast-700: #ffffff;
+  --baexpress-primary-contrast-800: #ffffff;
+  --baexpress-primary-contrast-900: #ffffff;
+  --baexpress-primary-contrast-A100: #000000;
+  --baexpress-primary-contrast-A200: #000000;
+  --baexpress-primary-contrast-A400: #ffffff;
+  --baexpress-primary-contrast-A700: #ffffff;
+
+  /* RGB để sử dụng độ mờ nếu cần */
+  --baexpress-primary-rgb: 1, 50, 144;
+}
+
+// Sử dụng CSS Variable cho Màu chính. Giá trị mặc định (fallback) là #013290
+$primary-color: var(--baexpress-primary-500, #013290);
+$primary-rgb: var(--baexpress-primary-rgb, 1, 50, 144);
+$secondary-color: #64748b;
+$success-color: #22c55e;
+$danger-color: #ef4444;
+$bg-light: #f8fafc;
+$text-color: #000;
+$font-main: 'Inter', sans-serif;

@@ -1,0 +1,57 @@
+<div class="flex flex-col h-full">
+  <!-- Sidebar Header -->
+  <div class="h-16 flex items-center px-6 border-b border-gray-100 dark:border-gray-700 shrink-0">
+    <div class="flex items-center gap-3 font-bold text-xl text-primary">
+      <mat-icon class="!w-8 !h-8 text-[32px]">local_shipping</mat-icon>
+      <span>BA Express</span>
+    </div>
+  </div>
+
+  <!-- Navigation Menu -->
+  <div class="flex-1 overflow-y-auto py-4 custom-scrollbar">
+    <mat-accordion displayMode="flat" multi>
+      <ng-container *ngTemplateOutlet="menuTemplate; context: { $implicit: menuItems() }"></ng-container>
+    </mat-accordion>
+  </div>
+
+  <!-- Sidebar Footer -->
+  <div class="p-4 border-t border-gray-100 dark:border-gray-700 shrink-0">
+    <button mat-button color="warn" class="w-full justify-start !px-4" (click)="logout()">
+      <mat-icon class="!mr-3">logout</mat-icon>
+      {{ 'LAYOUT.NAVBAR.LOGOUT' | translate }}
+    </button>
+  </div>
+</div>
+
+<!-- Recursive Template -->
+<ng-template #menuTemplate let-items>
+  @for (item of items; track item.label) {
+    <!-- Check if item has children -->
+    @if (!item.children || item.children.length === 0) {
+      <!-- Single Item -->
+      <a [routerLink]="item.path"
+         [routerLinkActiveOptions]="{exact: item.path === '/'}"
+         routerLinkActive="bg-primary/10 text-primary !font-semibold"
+         #rla="routerLinkActive"
+         class="mx-3 rounded-lg mb-1 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors h-12 flex items-center px-4 cursor-pointer no-underline text-gray-700 dark:text-gray-300 block">
+        <mat-icon class="text-gray-500 dark:text-gray-400 mr-3" [class.text-primary]="rla.isActive">{{ item.icon }}</mat-icon>
+        <span class="font-medium text-sm truncate flex-1" [class.text-primary]="rla.isActive">{{ item.label | translate }}</span>
+      </a>
+    } @else {
+      <!-- Parent Item with Expansion Panel -->
+      <mat-expansion-panel class="mat-elevation-z0 bg-transparent !rounded-none group">
+        <mat-expansion-panel-header class="!h-12 !px-4 mx-3 !rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors mb-1">
+          <mat-panel-title class="flex items-center !mr-0 text-gray-700 dark:text-gray-300 group-hover:text-primary transition-colors">
+            <mat-icon class="text-gray-500 dark:text-gray-400 mr-3 group-hover:text-primary transition-colors">{{ item.icon }}</mat-icon>
+            <span class="font-medium text-sm truncate">{{ item.label | translate }}</span>
+          </mat-panel-title>
+        </mat-expansion-panel-header>
+
+        <!-- Children Container -->
+        <div class="flex flex-col mt-1 bg-gray-50/50 dark:bg-gray-800/30 rounded-lg mx-3 py-1 pl-4">
+           <ng-container *ngTemplateOutlet="menuTemplate; context: { $implicit: item.children }"></ng-container>
+        </div>
+      </mat-expansion-panel>
+    }
+  }
+</ng-template>

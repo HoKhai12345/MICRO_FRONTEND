@@ -1,0 +1,23 @@
+@use 'variables' as *;
+
+// Tailwind handles most styles now.
+// Keeping this file for specific overrides if needed.
+
+.mat-mdc-card-header {
+  display: flex;
+  flex-direction: column;
+}
+
+// Ensure icons are centered in the circle
+.mat-icon {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+}
+
+// Custom spinner style to make it white on primary button
+:host ::ng-deep {
+  .custom-spinner circle {
+    stroke: white !important;
+  }
+}

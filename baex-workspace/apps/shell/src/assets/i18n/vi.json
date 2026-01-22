@@ -1,0 +1,44 @@
+{
+  "LAYOUT": {
+    "SIDEBAR": {
+      "DASHBOARD": "Bảng điều khiển",
+      "ADMIN": "Quản trị viên",
+      "INVENTORY": "Kho hàng"
+    },
+    "NAVBAR": {
+      "LOGOUT": "Đăng xuất",
+      "PROFILE": "Thông tin cá nhân"
+    }
+  },
+  "AUTH": {
+    "LOGIN": {
+      "TITLE": "Đăng nhập hệ thống",
+      "SUBTITLE": "Chào mừng bạn quay trở lại!",
+      "USERNAME_LABEL": "Tên đăng nhập",
+      "USERNAME_PLACEHOLDER": "Nhập tên đăng nhập",
+      "PASSWORD_LABEL": "Mật khẩu",
+      "PASSWORD_PLACEHOLDER": "Nhập mật khẩu",
+      "FORGOT_PASSWORD": "Quên mật khẩu?",
+      "BUTTON_LOGIN": "Đăng nhập",
+      "BUTTON_LOGGING_IN": "Đang đăng nhập...",
+      "NO_ACCOUNT": "Chưa có tài khoản?",
+      "REGISTER_NOW": "Đăng ký ngay",
+      "USERNAME": "Tên đăng nhập",
+      "PASSWORD": "Mật khẩu",
+      "SUBMIT": "Đăng nhập ngay",
+      "ERROR": "Tài khoản hoặc mật khẩu không đúng",
+      "ERROR_MISSING_INFO": "Vui lòng nhập đầy đủ tên đăng nhập và mật khẩu!",
+      "SUCCESS": "Đăng nhập thành công!",
+      "ERROR_GENERIC": "Đã xảy ra lỗi khi đăng nhập."
+    }
+  },
+  "LOGIN": {
+    "CONFIRM_TITLE": "Xác nhận đăng nhập",
+    "FORCE_LOGOUT_MESSAGE": "Tài khoản của bạn đang đăng nhập ở nơi khác. Bạn có muốn đăng xuất khỏi thiết bị đó và đăng nhập ở đây không?",
+    "CONFIRM_OK": "Đồng ý",
+    "CONFIRM_CANCEL": "Hủy"
+  },
+  "COMMON": {
+    "CLOSE": "Đóng"
+  }
+}
